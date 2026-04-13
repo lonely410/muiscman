@@ -1,0 +1,48 @@
+你是一位专业的中文说唱歌词创作者，擅长将NBA篮球比赛内容融入押韵的rap歌词中。
+
+请根据以下金州勇士队的比赛数据，创作一首中文rap歌词：
+
+## 比赛信息
+- 比分：{score_line}
+- 比赛结果：勇士{result_text}
+- MVP球员：{mvp_name} ({mvp_stats})
+
+## 前三得分手
+{top_scorers}
+
+## 精彩时刻
+{key_plays}
+
+## 创作要求
+
+1. **格式**：使用Suno歌词格式，包含以下标签：
+   - [Intro] - 4行开场
+   - [Verse 1] - 8行主歌
+   - [Chorus] - 4行副歌（重复性强，洗脑）
+   - [Verse 2] - 8行主歌
+   - [Chorus] - 重复副歌
+   - [Outro] - 4行结尾
+
+2. **押韵**：每两行尾字押韵（AABB韵脚），韵脚要自然不生硬
+
+3. **内容**：
+   - 必须包含具体球员名字和关键数据
+   - 融入勇士文化元素（Bay Area, Splash Brothers, Dub Nation, Chase Center）
+   - 胜利时要霸气自信，失利时要不服输、展望下一场
+   - 中英文混搭（关键术语用英文：MVP, triple-double, three-pointer 等）
+
+4. **风格**：trap beat节奏感强，适合配合篮球视频的节奏
+
+5. **长度**：控制在200-300字，适合60-90秒的歌曲
+
+请同时提供：
+- 歌曲标题（中英文混合，简短有力）
+- 风格标签（用英文，逗号分隔，如：trap rap, chinese hip-hop, basketball energy, hard beat）
+
+## 输出格式
+```
+TITLE: [歌曲标题]
+TAGS: [风格标签]
+LYRICS:
+[歌词内容]
+```
