@@ -13,9 +13,9 @@ NBA_REQUEST_HEADERS = {
     "Referer": "https://www.nba.com/",
 }
 
-# --- Anthropic (Claude) ---
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-ANTHROPIC_MODEL = "claude-sonnet-4-20250514"
+# --- OpenAI (GPT) ---
+OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY", "")
+OPENAI_MODEL = "gpt-5.4"
 
 # --- Suno API Proxy ---
 SUNO_API_BASE = os.environ.get("SUNO_API_BASE", "https://api.sunoapi.org")

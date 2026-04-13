@@ -1,5 +1,5 @@
 nba_api>=1.4
-anthropic>=0.40
+openai>=1.30
 moviepy>=2.0
 librosa>=0.11
 requests>=2.31

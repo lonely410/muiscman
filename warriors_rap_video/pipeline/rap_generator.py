@@ -1,4 +1,4 @@
-"""Step 2: Generate rap lyrics from game data using Claude."""
+"""Step 2: Generate rap lyrics from game data using OpenAI GPT."""
 
 from __future__ import annotations
 
@@ -7,9 +7,9 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
-import anthropic
+from openai import OpenAI
 
-from config import ANTHROPIC_API_KEY, ANTHROPIC_MODEL
+from config import OPENAI_API_KEY, OPENAI_MODEL
 from pipeline.nba_data import GameSummary
 
 TEMPLATE_PATH = Path(__file__).parent.parent / "templates" / "rap_prompt.txt"
@@ -100,17 +100,17 @@ def _parse_response(text: str) -> RapLyrics:
 
 
 def generate_rap_lyrics(summary: GameSummary) -> RapLyrics:
-    """Generate rap lyrics for a Warriors game using Claude."""
-    client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
+    """Generate rap lyrics for a Warriors game using OpenAI GPT."""
+    client = OpenAI(api_key=OPENAI_API_KEY)
     prompt = _build_prompt(summary)
 
-    message = client.messages.create(
-        model=ANTHROPIC_MODEL,
+    response = client.chat.completions.create(
+        model=OPENAI_MODEL,
         max_tokens=2000,
         messages=[{"role": "user", "content": prompt}],
     )
 
-    response_text = message.content[0].text
+    response_text = response.choices[0].message.content
     return _parse_response(response_text)
 
 
